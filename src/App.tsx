@@ -371,7 +371,7 @@ const App = () => {
           <h1 className="text-3xl font-bold text-transparent bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text whitespace-nowrap">BeautyHub</h1>
           
           <div className="flex-1">
-            <div className="relative"><input type="text" placeholder="Search products..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-purple-500 transition" /><Search size={20} className="absolute right-4 top-3.5 text-gray-400" /></div>
+            <div className="relative"><input type="text" placeholder="Search products..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-purple-500 transition" />{searchQuery && <button onClick={() => setSearchQuery('')} className="absolute right-12 top-3.5 text-gray-400 hover:text-gray-600"><X size={20} /></button>}<Search size={20} className="absolute right-4 top-3.5 text-gray-400" /></div>
           </div>
 
           <div className="flex items-center gap-6 whitespace-nowrap">
